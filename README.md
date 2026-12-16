@@ -1,6 +1,6 @@
 ## ════════
 
-𓂃 ࣪ ˖ 𖦹  ㅤㅤㅤㅤ✦ㅤㅤ ![visitors](https://visitor-badge.laobi.icu/badge?page_id=miuishab.visitor-badge&left_color=%23FFBB00&right_color=%23fb5381&logo=github&radius=10&height=23) ಇ.
+𓂃 ࣪ ˖ 𖦹  ㅤㅤㅤㅤ✦ㅤㅤ![visitors](https://visitor-badge.laobi.icu/badge?page_id=nezzgoooo.visitor-badge&left_text=balloons&left_color=%2360629f&right_color=%23c256a0&logo=github&radius=8)  ಇ.
 ﹋﹋﹋﹋
 
 ㅤㅤㅤㅤㅤㅤ▬▬ι═══════ﺤ ㅤ𒉼𒀼𒁇𐏓𒆸𐎠𒀼   𓄧
