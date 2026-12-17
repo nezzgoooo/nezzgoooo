@@ -7,7 +7,10 @@
 </p>
 
 <p align="center">
-    <img src="https://imgur.com/a/7BkiTb2" alt="akiruitoya" width="800">
+    <img src="https://i.imgur.com/XRiC0YP.png" alt="akiruitoya" width="500">
+</p>
+<p align="center">
+ me and schi btw
 </p>
 
 
