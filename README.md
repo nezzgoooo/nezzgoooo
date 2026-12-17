@@ -5,16 +5,31 @@
 <p align="center">
  ▬▬ι═══════ﺤ 𒉼𒀼𒁇𐏓𒆸𐎠𒀼   𓄧
 </p>
+<p align="center">
+IM NEZU ₍^. .^₎Ⳋ 17 he him
+          <p align="center">
+◜Rui & Toya & Airi IRL ˗ˏˋ ´ˎ˗
+                     <p align="center">
+            If I followed you — I loved your skin! feel free to block me if you want.
+<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤ<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<p align="center">
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+  
+
+                 
+<img src="https://i.imgur.com/XRiC0YP.png" width="865" align="left" />
+
 
 <p align="center">
-    <img src="https://i.imgur.com/XRiC0YP.png" alt="akiruitoya" width="500">
-</p>
-<p align="center">
- me and schi btw
-</p>
-
-
-        ᴜɪ ʀ ᴍɪsʜᴀ 𑄝
-          ʜᴇ / ᴛʜᴇʏ * ʀᴜ ᴇɴɢ ! 16
-       ≽^• ˕ • ྀི≼    ɪʀʟ 𝓣sᴜᴋᴀsᴀ & 𝐀ɪʀɪ & 𝓡ᴜɪ
-                               ⢏⢢⣀⡔⡹
+◄  me and bro
+I love him so much, he’s the coolest and funniest guy ever...!
+He’s such a total sweetheart and literally the cutest Akito irl ever. trust me.
+He’s got that vibe you just don’t find anymore.
+  
