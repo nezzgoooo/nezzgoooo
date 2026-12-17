@@ -6,9 +6,9 @@
  ▬▬ι═══════ﺤ 𒉼𒀼𒁇𐏓𒆸𐎠𒀼   𓄧
 </p>
 
-<div id="header"> 
-  <img src="https://media.giphy.com/media/rhgpS72ObdMdaYdY1k/giphy.gif" style="object-fit: contain; margin-left: auto; margin-right: 7rem;"> 
-  </div>
+<p align="center">
+    <img src="https://imgur.com/a/7BkiTb2" alt="akiruitoya" width="800">
+</p>
 
 
         ᴜɪ ʀ ᴍɪsʜᴀ 𑄝
