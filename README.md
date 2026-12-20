@@ -10,7 +10,7 @@ IM NEZU ₍^. .^₎Ⳋ 17 he him
           <p align="center">
 ◜Rui & Toya & Airi IRL ˗ˏˋ ´ˎ˗
                      <p align="center">
-            If I followed you — I loved your skin! feel free to block me if you want.
+            If I followed you — I loved your skin ! 
 <p align="center">
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 <p align="center">
